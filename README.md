@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  🌐 <b>Português (Brasil)</b> · <a href="README_EN.md">English</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/vers%C3%A3o-0.10.0%20beta-22E1FF?style=for-the-badge" alt="Versão 0.10.0 beta">
   <img src="https://img.shields.io/badge/status-em%20testes-FF4D7D?style=for-the-badge" alt="Em testes">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2B2B2B?style=for-the-badge&logo=windows" alt="Windows 10 e 11">
